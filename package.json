@@ -1,0 +1,15 @@
+{
+  "name": "whatsapp-resumo",
+  "version": "1.0.0",
+  "description": "Resumo diário de conversas WhatsApp via Z-API + Claude",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0",
+    "node-cron": "^3.0.3",
+    "@anthropic-ai/sdk": "^0.20.0"
+  }
+}
